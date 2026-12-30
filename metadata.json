@@ -1,0 +1,6 @@
+{
+  "name": "Spensa Apps",
+  "description": "Portal aplikasi digital resmi SMP Negeri 1 Banjarmasin dengan akses web cepat, favorit, riwayat kunjungan, dan profil sekolah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

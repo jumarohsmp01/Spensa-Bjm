@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Spensa Apps</string>
+    <string name="school_full_name">SMP Negeri 1 Banjarmasin</string>
+    <string name="school_short_name">SPENSA</string>
+    <string name="school_npsn">30304177</string>
+    <string name="school_address">Jl. Batu Tiban No. 23, Komplek Mulawarman, Kel. Teluk Dalam, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70117</string>
+    <string name="school_phone">(0511) 3353581</string>
+    <string name="school_phone_dial">+625113353581</string>
+    <string name="school_vision">Berakhlak mulia, cerdas dan kompetitif dalam mutu dan berbudaya lingkungan.</string>
+
+    <string name="nav_portal">Portal</string>
+    <string name="nav_bookmarks">Favorit</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_info">Sekolah</string>
+
+    <string name="action_back">Kembali</string>
+    <string name="action_forward">Maju</string>
+    <string name="action_reload">Muat ulang</string>
+    <string name="action_home">Beranda Aplikasi</string>
+    <string name="action_bookmark_add">Simpan ke Favorit</string>
+    <string name="action_bookmark_remove">Hapus dari Favorit</string>
+    <string name="action_share">Bagikan tautan</string>
+    <string name="action_open_browser">Buka di Browser</string>
+    <string name="action_desktop_mode">Situs Desktop</string>
+    <string name="action_mobile_mode">Situs Seluler</string>
+    <string name="action_clear_cache">Hapus Cache</string>
+    <string name="action_more_options">Opsi lainnya</string>
+    <string name="action_retry">Coba Lagi</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_clear_all">Hapus Semua</string>
+    <string name="action_add_bookmark">Tambah Favorit</string>
+    <string name="action_call">Hubungi</string>
+    <string name="action_copy">Salin</string>
+    <string name="action_open">Buka</string>
+
+    <string name="msg_offline_title">Halaman Belum Dapat Dimuat</string>
+    <string name="msg_offline_body">Pastikan koneksi internet aktif, lalu coba muat ulang portal aplikasi SMPN 1 Banjarmasin.</string>
+    <string name="msg_bookmark_saved">Ditambahkan ke Favorit</string>
+    <string name="msg_bookmark_removed">Dihapus dari Favorit</string>
+    <string name="msg_cache_cleared">Cache web berhasil dibersihkan</string>
+    <string name="msg_history_cleared">Riwayat kunjungan dibersihkan</string>
+    <string name="msg_copied">Disalin ke papan klip</string>
+    <string name="msg_download_started">Mengunduh berkas…</string>
+    <string name="msg_no_app_for_link">Tidak ada aplikasi yang dapat membuka tautan ini</string>
+
+    <string name="empty_bookmarks_title">Belum Ada Tautan Favorit</string>
+    <string name="empty_bookmarks_body">Ketuk ikon bintang saat membuka halaman di Portal untuk menyimpannya agar lebih cepat diakses.</string>
+    <string name="empty_history_title">Riwayat Masih Kosong</string>
+    <string name="empty_history_body">Halaman portal sekolah yang Anda buka akan tercatat secara otomatis di perangkat ini.</string>
+</resources>
